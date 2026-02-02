@@ -27,8 +27,5 @@ It outputs results in clean JSON and demonstrates basic security awareness.
 Run using the sample file:
 python3 main.py sample_input.txt
 
-Or using stdin:
-cat sample_input.txt | python3 main.py
-
 The program prints JSON and also writes `sample_output.json`.
 
