@@ -1,0 +1,51 @@
+{
+  "emails": {
+    "count": 3,
+    "redacted": [
+      "n*******7@gmail.com",
+      "d*********h@alustudent.com",
+      "d***********3@gmail.com"
+    ]
+  },
+  "urls": {
+    "count": 2,
+    "items": [
+      "https://www.crunchyroll.com/discover",
+      "https://mangadex.org"
+    ]
+  },
+  "phone_numbers": {
+    "count": 4,
+    "redacted": [
+      "***-***-**52",
+      "***-***-**85",
+      "***-***-**66",
+      "***-***-**06"
+    ]
+  },
+  "credit_cards": {
+    "valid_count": 0,
+    "invalid_count": 3,
+    "valid_redacted": [],
+    "invalid_redacted": [
+      "**** **** **** 2073",
+      "**** **** **** 2073",
+      "**** **** **** 2073"
+    ]
+  },
+  "times": {
+    "count": 2,
+    "items": [
+      "14:30",
+      "2:30"
+    ]
+  },
+  "currency_amounts_rwf": {
+    "count": 3,
+    "items": [
+      "RWF 1,200,000",
+      "RWF 15000",
+      "RWF 250,000"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+[2026-02-02 14:30] INFO API payload received.
+
+Emails:
+ntwalid07@gmail.com
+d.kazabavah@alustudent.com
+davidntwari83@gmail.com
+
+URLs:
+https://www.crunchyroll.com/discover
+https://mangadex.org/
+javascript:alert(1)
+
+Phone numbers (assignment formats):
+(079) 138-6352
+078-859-7085
+078.503.3066
+078-607-3406
+
+Credit card numbers:
+4087 5734 8012 2073
+4087-5734-8012-2073
+4087573480122073
+
+Time formats:
+14:30
+2:30 PM
+25:90
+
+Currency (RWF):
+RWF 1,200,000
+RWF 15000
+RWF 250,000
+
